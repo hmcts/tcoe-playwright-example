@@ -5,7 +5,7 @@ __metadata:
   version: 10
   cacheKey: 10
 
-"@axe-core/playwright@npm:^4.11.0, @axe-core/playwright@npm:^4.14.1":
+"@axe-core/playwright@npm:^4.11.0":
   version: 4.14.1
   resolution: "@axe-core/playwright@npm:4.14.1"
   dependencies:
@@ -145,7 +145,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hmcts/playwright-common@npm:^1.1.8":
+"@hmcts/playwright-common@npm:^1.1.7":
   version: 1.1.8
   resolution: "@hmcts/playwright-common@npm:1.1.8"
   dependencies:
@@ -281,7 +281,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@playwright/test@npm:^1.65.2":
+"@playwright/test@npm:^1.64.0":
   version: 1.65.2
   resolution: "@playwright/test@npm:1.65.2"
   dependencies:
@@ -514,7 +514,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^22.20.8":
+"@types/node@npm:^22.15.34":
   version: 22.20.8
   resolution: "@types/node@npm:22.20.8"
   dependencies:
@@ -530,7 +530,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript-eslint/eslint-plugin@npm:8.75.0, @typescript-eslint/eslint-plugin@npm:^8.75.0":
+"@typescript-eslint/eslint-plugin@npm:8.75.0, @typescript-eslint/eslint-plugin@npm:^8.8.0":
   version: 8.75.0
   resolution: "@typescript-eslint/eslint-plugin@npm:8.75.0"
   dependencies:
@@ -550,7 +550,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript-eslint/parser@npm:8.75.0, @typescript-eslint/parser@npm:^8.75.0, @typescript-eslint/parser@npm:^8.8.0":
+"@typescript-eslint/parser@npm:8.75.0, @typescript-eslint/parser@npm:^8.8.0":
   version: 8.75.0
   resolution: "@typescript-eslint/parser@npm:8.75.0"
   dependencies:
@@ -933,12 +933,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"baseline-browser-mapping@npm:^2.9.0":
-  version: 2.9.13
-  resolution: "baseline-browser-mapping@npm:2.9.13"
+"baseline-browser-mapping@npm:^2.11.37":
+  version: 2.11.43
+  resolution: "baseline-browser-mapping@npm:2.11.43"
   bin:
-    baseline-browser-mapping: dist/cli.js
-  checksum: 10/304fcd0668941aabf9cf59e7852481767ed9ca9f6e4355afe7e4af2008eab14cd55676bd9078226f24895b5225c28693a91c59c561b36c3baae7262ad0e56f26
+    baseline-browser-mapping: dist/cli.cjs
+  checksum: 10/e478d4b8f996ad0b242867bf8c35c1b04769a6362ab395707d2deae5c694b81dbcccc9208123ba4ace7d73c0bdcf1b084ac4b76e40873d64f6529bf78cef6a35
   languageName: node
   linkType: hard
 
@@ -997,12 +997,12 @@ __metadata:
   linkType: hard
 
 "brace-expansion@npm:^1.1.7":
-  version: 1.1.12
-  resolution: "brace-expansion@npm:1.1.12"
+  version: 1.1.22
+  resolution: "brace-expansion@npm:1.1.22"
   dependencies:
     balanced-match: "npm:^1.0.0"
     concat-map: "npm:0.0.1"
-  checksum: 10/12cb6d6310629e3048cadb003e1aca4d8c9bb5c67c3c321bafdd7e7a50155de081f78ea3e0ed92ecc75a9015e784f301efc8132383132f4f7904ad1ac529c562
+  checksum: 10/8d8705570ee95877a2e3e1e90904785f394bb415670b5ea4faac343ecc3e6e1a4d1b736b40c2dcc4774c5dcb04ac6afd456afc081686faf99c9dcf1d3f4b76ff
   languageName: node
   linkType: hard
 
@@ -1016,17 +1016,17 @@ __metadata:
   linkType: hard
 
 "browserslist@npm:^4.28.1":
-  version: 4.28.1
-  resolution: "browserslist@npm:4.28.1"
+  version: 4.29.6
+  resolution: "browserslist@npm:4.29.6"
   dependencies:
-    baseline-browser-mapping: "npm:^2.9.0"
-    caniuse-lite: "npm:^1.0.30001759"
-    electron-to-chromium: "npm:^1.5.263"
-    node-releases: "npm:^2.0.27"
-    update-browserslist-db: "npm:^1.2.0"
+    baseline-browser-mapping: "npm:^2.11.37"
+    caniuse-lite: "npm:^1.0.30001826"
+    electron-to-chromium: "npm:^1.5.486"
+    node-releases: "npm:^2.0.64"
+    update-browserslist-db: "npm:^1.4.0"
   bin:
     browserslist: cli.js
-  checksum: 10/64f2a97de4bce8473c0e5ae0af8d76d1ead07a5b05fc6bc87b848678bb9c3a91ae787b27aa98cdd33fc00779607e6c156000bed58fefb9cf8e4c5a183b994cdb
+  checksum: 10/4c3e198b6dc6a3660f6e92dbe6db9391d7d8d768a88c7c0520c7598421fdcb197afdb61b6e9e440ad155c5985b0937808aaa95b9a7a3486bc46b65edba0e9848
   languageName: node
   linkType: hard
 
@@ -1090,10 +1090,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"caniuse-lite@npm:^1.0.30001759, caniuse-lite@npm:^1.0.30001760":
+"caniuse-lite@npm:^1.0.30001760":
   version: 1.0.30001763
   resolution: "caniuse-lite@npm:1.0.30001763"
   checksum: 10/66efb73a641fe2612f561d0f32e5b55415b742dfa3b585f69891b2306cddd8f79bc1a1b0eaac42512686ba9cff59c049aaf1a50192eb5bd27d6f6890c934a5ae
+  languageName: node
+  linkType: hard
+
+"caniuse-lite@npm:^1.0.30001826":
+  version: 1.0.30001832
+  resolution: "caniuse-lite@npm:1.0.30001832"
+  checksum: 10/076944aa5a800842028be5c54540be4825d083807e1a5c8d2b8f6adc4c1cc6d9e1b382c582148bba3d5e75de447cd4f694276b77653332577d2306ff8a9066e2
   languageName: node
   linkType: hard
 
@@ -1505,10 +1512,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"electron-to-chromium@npm:^1.5.263":
-  version: 1.5.267
-  resolution: "electron-to-chromium@npm:1.5.267"
-  checksum: 10/05e55e810cb6a3cda8d29dfdeec7ac0e59727a77a796a157f1a1d65edac16d45eed69ed5c99e354872ab16c48967c2d0a0600653051ae380a3b7a4d6210b1e60
+"electron-to-chromium@npm:^1.5.486":
+  version: 1.5.505
+  resolution: "electron-to-chromium@npm:1.5.505"
+  checksum: 10/550cabf982740ce2bfe2105c773f363cee63b84e7b698d4e188a3200a2b14389b23086e033b445ae02f783491b2c9e387ea88df8befc097266563f48b3ad51c4
   languageName: node
   linkType: hard
 
@@ -2687,7 +2694,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lighthouse@npm:13, lighthouse@npm:^13.8.0":
+"lighthouse@npm:13, lighthouse@npm:^13.4.1":
   version: 13.8.0
   resolution: "lighthouse@npm:13.8.0"
   dependencies:
@@ -2862,9 +2869,9 @@ __metadata:
   linkType: hard
 
 "lodash@npm:^4.17.21":
-  version: 4.17.21
-  resolution: "lodash@npm:4.17.21"
-  checksum: 10/c08619c038846ea6ac754abd6dd29d2568aa705feb69339e836dfa8d8b09abbb2f859371e86863eda41848221f9af43714491467b5b0299122431e202bb0c532
+  version: 4.18.1
+  resolution: "lodash@npm:4.18.1"
+  checksum: 10/306fea53dfd39dad1f03d45ba654a2405aebd35797b673077f401edb7df2543623dc44b9effbb98f69b32152295fff725a4cec99c684098947430600c6af0c3f
   languageName: node
   linkType: hard
 
@@ -3140,10 +3147,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-releases@npm:^2.0.27":
-  version: 2.0.27
-  resolution: "node-releases@npm:2.0.27"
-  checksum: 10/f6c78ddb392ae500719644afcbe68a9ea533242c02312eb6a34e8478506eb7482a3fb709c70235b01c32fe65625b68dfa9665113f816d87f163bc3819b62b106
+"node-releases@npm:^2.0.64":
+  version: 2.0.68
+  resolution: "node-releases@npm:2.0.68"
+  checksum: 10/2cae655d83b3e7137bad8bc6a7748984030a502a486e45d98238c2a2c4337924545908bf34190ebd32f582e20d9c1d111b85a2b34c022f693a9750d81b14171e
   languageName: node
   linkType: hard
 
@@ -3404,7 +3411,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright-core@npm:1.65.2, playwright-core@npm:^1.65.2":
+"playwright-core@npm:1.65.2, playwright-core@npm:^1.64.0":
   version: 1.65.2
   resolution: "playwright-core@npm:1.65.2"
   bin:
@@ -3429,7 +3436,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright@npm:1.65.2, playwright@npm:^1.65.2":
+"playwright@npm:1.65.2, playwright@npm:^1.64.0":
   version: 1.65.2
   resolution: "playwright@npm:1.65.2"
   dependencies:
@@ -3490,12 +3497,12 @@ __metadata:
   linkType: hard
 
 "proxy-addr@npm:~2.0.7":
-  version: 2.0.7
-  resolution: "proxy-addr@npm:2.0.7"
+  version: 2.0.8
+  resolution: "proxy-addr@npm:2.0.8"
   dependencies:
     forwarded: "npm:0.2.0"
     ipaddr.js: "npm:1.9.1"
-  checksum: 10/f24a0c80af0e75d31e3451398670d73406ec642914da11a2965b80b1898ca6f66a0e3e091a11a4327079b2b268795f6fa06691923fef91887215c3d0e8ea3f68
+  checksum: 10/6922b732c5625a9ba174c053bf3a750a80c87f19b7c62919f88ff01834eb80e2467834cfa72fc48b3a7ed6b3d18daadf773f6efb21db1c5fcc76d784509fcf1f
   languageName: node
   linkType: hard
 
@@ -4080,13 +4087,13 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "tcoe-playwright-example@workspace:."
   dependencies:
-    "@axe-core/playwright": "npm:^4.14.1"
+    "@axe-core/playwright": "npm:^4.11.0"
     "@eslint/js": "npm:^9.11.1"
-    "@hmcts/playwright-common": "npm:^1.1.8"
-    "@playwright/test": "npm:^1.65.2"
-    "@types/node": "npm:^22.20.8"
-    "@typescript-eslint/eslint-plugin": "npm:^8.75.0"
-    "@typescript-eslint/parser": "npm:^8.75.0"
+    "@hmcts/playwright-common": "npm:^1.1.7"
+    "@playwright/test": "npm:^1.64.0"
+    "@types/node": "npm:^22.15.34"
+    "@typescript-eslint/eslint-plugin": "npm:^8.8.0"
+    "@typescript-eslint/parser": "npm:^8.8.0"
     axios: "npm:^1.22.0"
     cross-env: "npm:^7.0.3"
     dotenv: "npm:^17.0.0"
@@ -4094,20 +4101,18 @@ __metadata:
     eslint-plugin-playwright: "npm:^2.0.0"
     get-port: "npm:^7.1.0"
     globals: "npm:^16.0.0"
-    lighthouse: "npm:^13.8.0"
+    lighthouse: "npm:^13.4.1"
     odhin-reports-playwright: "npm:1.5.0"
-    playwright: "npm:^1.65.2"
-    playwright-core: "npm:^1.65.2"
+    playwright: "npm:^1.64.0"
+    playwright-core: "npm:^1.64.0"
     playwright-lighthouse: "npm:^4.0.0"
     postcss: "npm:^8.5.34"
-    qs: "npm:^6.17.2"
     typescript: "npm:^5.6.2"
-    typescript-eslint: "npm:^8.75.0"
+    typescript-eslint: "npm:^8.8.0"
     uuid: "npm:^14.0.3"
-    vite: "npm:^8.4.2"
+    vite: "npm:^8.4.1"
     vitest: "npm:^5.1.2"
     winston: "npm:^3.13.0"
-    ws: "npm:^8.23.2"
   languageName: unknown
   linkType: soft
 
@@ -4268,7 +4273,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript-eslint@npm:^8.74.0, typescript-eslint@npm:^8.75.0":
+"typescript-eslint@npm:^8.74.0, typescript-eslint@npm:^8.8.0":
   version: 8.75.0
   resolution: "typescript-eslint@npm:8.75.0"
   dependencies:
@@ -4372,9 +4377,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"update-browserslist-db@npm:^1.2.0":
-  version: 1.2.3
-  resolution: "update-browserslist-db@npm:1.2.3"
+"update-browserslist-db@npm:^1.4.0":
+  version: 1.4.0
+  resolution: "update-browserslist-db@npm:1.4.0"
   dependencies:
     escalade: "npm:^3.2.0"
     picocolors: "npm:^1.1.1"
@@ -4382,7 +4387,7 @@ __metadata:
     browserslist: ">= 4.21.0"
   bin:
     update-browserslist-db: cli.js
-  checksum: 10/059f774300efb4b084a49293143c511f3ae946d40397b5c30914e900cd5691a12b8e61b41dd54ed73d3b56c8204165a0333107dd784ccf8f8c81790bcc423175
+  checksum: 10/518f8436a4be3b25c5f2881a70399b9b7315544209ca8af3bf8eaa6d82efc82381249a7bde158c27025a96757e8263244adace3d5dfca619e6c9e29389ffa696
   languageName: node
   linkType: hard
 
@@ -4439,7 +4444,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:^8.4.2":
+"vite@npm:^8.4.1":
   version: 8.4.2
   resolution: "vite@npm:8.4.2"
   dependencies:
