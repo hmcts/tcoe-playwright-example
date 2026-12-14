@@ -5,7 +5,7 @@ __metadata:
   version: 10
   cacheKey: 10
 
-"@axe-core/playwright@npm:^4.11.0, @axe-core/playwright@npm:^4.14.1":
+"@axe-core/playwright@npm:^4.11.0":
   version: 4.14.1
   resolution: "@axe-core/playwright@npm:4.14.1"
   dependencies:
@@ -281,7 +281,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@playwright/test@npm:^1.65.2":
+"@playwright/test@npm:^1.64.0":
   version: 1.65.2
   resolution: "@playwright/test@npm:1.65.2"
   dependencies:
@@ -514,12 +514,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^22.20.8":
-  version: 22.20.8
-  resolution: "@types/node@npm:22.20.8"
+"@types/node@npm:^22.15.34":
+  version: 22.20.7
+  resolution: "@types/node@npm:22.20.7"
   dependencies:
     undici-types: "npm:~6.21.0"
-  checksum: 10/14145a7ba5fc440d851ea0a25f4608a82a2e090625753a361273a24354d58a795c752b4acc8329aaedc107daf571fa07467dad5026c114b389edb7f87aa91682
+  checksum: 10/e10901e63a8d07687e28d333a9c9025c4a45021ce6ac1462107d9330de06cb19232f6c9206fa416fe535ed6e331664b3a584793d81fe3021911df00337044a86
   languageName: node
   linkType: hard
 
@@ -530,7 +530,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript-eslint/eslint-plugin@npm:8.75.0, @typescript-eslint/eslint-plugin@npm:^8.75.0":
+"@typescript-eslint/eslint-plugin@npm:8.75.0, @typescript-eslint/eslint-plugin@npm:^8.8.0":
   version: 8.75.0
   resolution: "@typescript-eslint/eslint-plugin@npm:8.75.0"
   dependencies:
@@ -550,7 +550,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript-eslint/parser@npm:8.75.0, @typescript-eslint/parser@npm:^8.75.0, @typescript-eslint/parser@npm:^8.8.0":
+"@typescript-eslint/parser@npm:8.75.0, @typescript-eslint/parser@npm:^8.8.0":
   version: 8.75.0
   resolution: "@typescript-eslint/parser@npm:8.75.0"
   dependencies:
@@ -2687,7 +2687,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lighthouse@npm:13, lighthouse@npm:^13.8.0":
+"lighthouse@npm:13, lighthouse@npm:^13.4.1":
   version: 13.8.0
   resolution: "lighthouse@npm:13.8.0"
   dependencies:
@@ -3404,7 +3404,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright-core@npm:1.65.2, playwright-core@npm:^1.65.2":
+"playwright-core@npm:1.65.2, playwright-core@npm:^1.64.0":
   version: 1.65.2
   resolution: "playwright-core@npm:1.65.2"
   bin:
@@ -3429,7 +3429,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright@npm:1.65.2, playwright@npm:^1.65.2":
+"playwright@npm:1.65.2, playwright@npm:^1.64.0":
   version: 1.65.2
   resolution: "playwright@npm:1.65.2"
   dependencies:
@@ -4080,13 +4080,13 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "tcoe-playwright-example@workspace:."
   dependencies:
-    "@axe-core/playwright": "npm:^4.14.1"
+    "@axe-core/playwright": "npm:^4.11.0"
     "@eslint/js": "npm:^9.11.1"
     "@hmcts/playwright-common": "npm:^1.1.8"
-    "@playwright/test": "npm:^1.65.2"
-    "@types/node": "npm:^22.20.8"
-    "@typescript-eslint/eslint-plugin": "npm:^8.75.0"
-    "@typescript-eslint/parser": "npm:^8.75.0"
+    "@playwright/test": "npm:^1.64.0"
+    "@types/node": "npm:^22.15.34"
+    "@typescript-eslint/eslint-plugin": "npm:^8.8.0"
+    "@typescript-eslint/parser": "npm:^8.8.0"
     axios: "npm:^1.22.0"
     cross-env: "npm:^7.0.3"
     dotenv: "npm:^17.0.0"
@@ -4094,20 +4094,18 @@ __metadata:
     eslint-plugin-playwright: "npm:^2.0.0"
     get-port: "npm:^7.1.0"
     globals: "npm:^16.0.0"
-    lighthouse: "npm:^13.8.0"
+    lighthouse: "npm:^13.4.1"
     odhin-reports-playwright: "npm:1.5.0"
-    playwright: "npm:^1.65.2"
-    playwright-core: "npm:^1.65.2"
+    playwright: "npm:^1.64.0"
+    playwright-core: "npm:^1.64.0"
     playwright-lighthouse: "npm:^4.0.0"
     postcss: "npm:^8.5.34"
-    qs: "npm:^6.17.2"
     typescript: "npm:^5.6.2"
-    typescript-eslint: "npm:^8.75.0"
+    typescript-eslint: "npm:^8.8.0"
     uuid: "npm:^14.0.3"
-    vite: "npm:^8.4.2"
+    vite: "npm:^8.4.1"
     vitest: "npm:^5.1.2"
     winston: "npm:^3.13.0"
-    ws: "npm:^8.23.2"
   languageName: unknown
   linkType: soft
 
@@ -4268,7 +4266,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript-eslint@npm:^8.74.0, typescript-eslint@npm:^8.75.0":
+"typescript-eslint@npm:^8.74.0, typescript-eslint@npm:^8.8.0":
   version: 8.75.0
   resolution: "typescript-eslint@npm:8.75.0"
   dependencies:
@@ -4439,7 +4437,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:^8.4.2":
+"vite@npm:^8.4.1":
   version: 8.4.2
   resolution: "vite@npm:8.4.2"
   dependencies:
